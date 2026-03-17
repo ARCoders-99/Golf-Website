@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="icon" href="Images/Favicon/DALL·E-2024-11-27-02.09.ico"
+      type="image/x-icon" />
+    <link rel="apple-touch-icon"
+      href="/Images/Favicon/DALL·E-2024-11-27-02.09.ico" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet" />
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet" />
+
+    <link rel="stylesheet" href="Index.css" />
+
+    <title>Golf Website</title>
+  </head>
+
+  <body>
+    <!-- /* ///////////////////////////////////////// Header Section ////////////////////////////////// */ -->
+
+    <header id="header">
+      <p>
+        <i class="fas fa-tags"></i>30% off Storewide-Limited time
+        <a href="#" id="shop-now-link">Shop Now <i
+            class="fas fa-arrow-right"></i></a>
+        <span id="cross">&times;</span>
+      </p>
+    </header>
+
+    <!-- /* ///////////////////////////////////////// Navbar Section ////////////////////////////////// */ -->
+    <div class="nav">
+      <div class="logo golf-icon">
+        <svg class="svg-1" xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 64 64">
+          <circle cx="32" cy="32" r="30" stroke="white" stroke-width="4"
+            fill="white" />
+          <path d="M32 12 L34 44 L30 44 Z" fill="#28a745" />
+
+          <circle cx="32" cy="50" r="6" fill="#28a745" />
+
+        </svg>
+      </div>
+      <div class="hamburger" onclick="toggleMenu()">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+      <ul class="menu">
+        <li id="home-now-link-3">Home</li>
+        <li id="shop-now-link-3">About</li>
+        <li id="product-now-link-3">Services</li>
+        <li id="contact-now-link-3">Contact</li>
+      </ul>
+    </div>
+    <nav>
+      <div class="golf-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+          <circle cx="32" cy="32" r="30" stroke="white" stroke-width="4"
+            fill="white" />
+          <path d="M32 12 L34 44 L30 44 Z" fill="#28a745" />
+          <circle cx="32" cy="50" r="6" fill="#28a745" />
+        </svg>
+      </div>
+
+      <div id="navbar">
+        <ul class="menu-2">
+          <li id="home-now-link">Home</li>
+          <li id="shop-now-link-2">Shop<i
+              class="fas fa-angle-down dropdown-icon"></i></li>
+          <li id="product-now-link">Product <i
+              class="fas fa-angle-down dropdown-icon"></i></li>
+          <li id="contact-now-link">Contact Us</li>
+        </ul>
+      </div>
+
+      <div id="user-things">
+        <!-- ........................Hidden search bar/................................. -->
+        <div id="search-box-wrapper" class="hidden-box">
+          <form id="search-box-form">
+            <input type="text" placeholder="Search..." id="search-box-input" />
+            <button type="submit">Search</button>
+          </form>
+        </div>
+        <!-- Background blur -->
+        <div id="background-blur" class="hidden-box"></div>
+
+        <!-- ........................Hidden profile bar................................. -->
+
+        <!-- Background Blur-2 -->
+        <div id="blur-overlay-2" class="hidden-3"></div>
+
+        <!-- Form Wrapper -->
+        <div id="form-wrapper-2" class="hidden-3">
+          <!-- Login Form hidden-->
+          <div id="login-form-2" class="form-2">
+            <form action>
+              <h3>Login</h3>
+              <input type="text" id="login-username" placeholder="Username"
+                autocomplete="username">
+              <input type="password" id="login-password" placeholder="Password"
+                autocomplete="current-password">
+              <div class="rem">
+                <input type="checkbox" id="remember-me-2" />
+                <label class="rem-2" for="remember-me">Remember Me</label>
+              </div>
+              <button id="login-button">Login</button>
+              <p>
+                Don't have an account? <a id="register-link"
+                  href="#">Register</a>
+              </p>
+            </form>
+          </div>
+          <!-- Register Form hidden -->
+          <div id="register-form" class="form-2 hidden-3">
+            <h3>Register</h3>
+            <input type="text" id="register-username" placeholder="Username"
+              autocomplete="username">
+            <input type="email" id="register-email" placeholder="Email" />
+            <button id="register-button">Register</button>
+            <p>
+              Already have an account? <a id="login-link" href="#">Login</a>
+            </p>
+          </div>
+        </div>
+
+        <i class="fas fa-search search-icon" id="icon-search"></i>
+        <i class="fas fa-user profile-icon" id="account-icon"></i>
+        <i class="fas fa-shopping-cart cart-icon">
+          <span id="cart-count">0</span></i>
+        <!-- Hidden Popup for reducing items -->
+        <div id="cart-popup--5" class="hidden-popup--5">
+          <div class="popup-content--5">
+            <button id="decrease-item-button--5">-</button>
+            <span id="current-item-count--5">0</span>
+            <button id="confirm-button--5">OK</button>
+          </div>
+        </div>
+        
+        <!-- Overlay for blur effect -->
+        <div id="overlay--5" class="hidden-popup--5"></div>
+
+      </div>
+    </nav>
+
+    <!-- /* ///////////////////////////////////////// Image Section ////////////////////////////////// */ -->
+
+    <div class="main-image" id="home-section">
+      <div class>
+        <h1>
+          More than <br />
+          just a Game. <br />
+          It's a lifestyle
+        </h1>
+        <p>
+          Wheather you are starting out,have played <br> your whole life or
+          you're a Tour pro, your <br>
+          your swing is like fingerprint
+        </p>
+        <button id="shopping-now-link">Shopping Now</button>
+      </div>
+    </div>
+
+    <!-- /* ///////////////////////////////////////// Slider Section ////////////////////////////////// */ -->
+    <div id="carouselExample" class="carousel slide " data-bs-ride="false">
+      <div class="feature container">
+        <h2>Featured</h2>
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExample"
+            data-bs-slide-to="0" class="active" aria-current="true"
+            aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExample"
+            data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExample"
+            data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+      </div>
+
+      <div id="carouselExampleDark" class="carousel slide container"
+        data-bs-ride="false">
+        <div class="carousel-inner slider-section">
+          <!-- ///////////////////////////////1st Slide/////////////////////////////////// -->
+          <div class="carousel-item active">
+            <div class="d-flex justify-content-between">
+              <!-- Image 1 -->
+              <div class="image-wrapper">
+                <img src="./Images/Card.svg" class="d-block img-fluid"
+                  alt="Image 1">
+                <button class="add-to-cart">Add to Cart</button>
+              </div>
+
+              <!-- Image 2 -->
+              <div class="image-wrapper">
+                <img src="./Images/Image Placeholder (2).svg"
+                  class="d-block img-fluid" alt="Image 2">
+                <button class="add-to-cart">Add to Cart</button>
+              </div>
+
+              <!-- Image 3 -->
+              <div class="image-wrapper">
+                <img src="./Images/Paste image (2).svg"
+                  class="d-block img-fluid" alt="Image 3">
+                <button class="add-to-cart">Add to Cart</button>
+              </div>
+
+              <!-- Image 4 -->
+              <div class="image-wrapper">
+                <img src="./Images/Paste image (3).svg"
+                  class="d-block img-fluid" alt="Image 4">
+                <button class="add-to-cart">Add to Cart</button>
+              </div>
+
+              <!-- Image 5 -->
+              <div class="image-wrapper">
+                <img src="./Images/Paste image (4).svg"
+                  class="d-block img-fluid" alt="Image 5">
+                <button class="add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ///////////////////////////////2nd Slide/////////////////////////////////// -->
+          <div class="carousel-item">
+            <div class="d-flex justify-content-between">
+              <!-- Image 1 -->
+              <div class="image-wrapper">
+                <img src="./Images/Image Placeholder (2).svg "
+                  class="d-block img-fluid"
+                  alt="Image 1">
+                <button class="add-to-cart">Add to Cart</button>
+              </div>
+
+              <!-- Image 2 -->
+              <div class="image-wrapper">
+                <img src="./Images/Card.svg"
+                  class="d-block img-fluid" alt="Image 2">
+                <button class="add-to-cart">Add to Cart</button>
+              </div>
+
+              <!-- Image 3 -->
+              <div class="image-wrapper">
+                <img src="./Images/Paste image (3).svg"
+                  class="d-block img-fluid" alt="Image 3">
+                <button class="add-to-cart">Add to Cart</button>
+              </div>
+
+              <!-- Image 4 -->
+              <div class="image-wrapper">
+                <img src="./Images/Paste image (2).svg"
+                  class="d-block img-fluid" alt="Image 4">
+                <button class="add-to-cart">Add to Cart</button>
+              </div>
+
+              <!-- Image 5 -->
+              <div class="image-wrapper">
+                <img src="./Images/Paste image (4).svg"
+                  class="d-block img-fluid" alt="Image 5">
+                <button class="add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ///////////////////////////////Third Slide/////////////////////////////////// -->
+          <div class="carousel-item ">
+            <div class="d-flex justify-content-between">
+              <!-- Image 1 -->
+              <div class="image-wrapper">
+                <img src="./Images/Paste image (4).svg"
+                  class="d-block img-fluid"
+                  alt="Image 1">
+                <button class="add-to-cart">Add to Cart</button>
+              </div>
+
+              <!-- Image 2 -->
+              <div class="image-wrapper">
+                <img src="./Images/Paste image (3).svg"
+                  class="d-block img-fluid" alt="Image 2">
+                <button class="add-to-cart">Add to Cart</button>
+              </div>
+
+              <!-- Image 3 -->
+              <div class="image-wrapper">
+                <img src="./Images/Paste image (2).svg"
+                  class="d-block img-fluid" alt="Image 3">
+                <button class="add-to-cart">Add to Cart</button>
+              </div>
+
+              <!-- Image 4 -->
+              <div class="image-wrapper">
+                <img src="./Images/Card.svg"
+                  class="d-block img-fluid" alt="Image 4">
+                <button class="add-to-cart">Add to Cart</button>
+              </div>
+
+              <!-- Image 5 -->
+              <div class="image-wrapper">
+                <img src="./Images/Card.svg"
+                  class="d-block img-fluid" alt="Image 5">
+                <button class="add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <!-- Carousel Controls -->
+
+          <button class="carousel-control-prev" type="button"
+            data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button"
+            data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+
+        </div>
+      </div>
+
+      <!-- ///////////////////////////////Categories Section/////////////////////////////////// -->
+      <div class="heading-3 container mt-5">
+        <h2>Shop by Cateories</h2> <br>
+      </div>
+      <div class="container categories mt-3">
+        <div class="image-item" id="shop-section">
+          <img src="./Images/Categories/img.svg" alt="Category 1">
+          <p class="mt-1">Golf Club</p>
+        </div>
+        <div class="image-item">
+          <img src="./Images/Categories/img (1).svg" alt="Category 2">
+          <p>Golf Balls</p>
+        </div>
+        <div class="image-item">
+          <img src="./Images/Categories/img (3).svg" alt="Category 3">
+          <p>Clothing</p>
+        </div>
+        <div class="image-item">
+          <img src="./Images/Categories/img (2).svg" alt="Category 4">
+          <p>Golf Bag</p>
+        </div>
+        <div class="image-item">
+          <img src="./Images/Categories/img (5).svg" alt="Category 5">
+          <p>Accessories</p>
+        </div>
+        <div class="image-item">
+          <img src="./Images/Categories/img (4).svg" alt="Category 6">
+          <p>Footwear</p>
+        </div>
+      </div>
+
+      <!-- ///////////////////////////////Timer Section/////////////////////////////////// -->
+      <div class="container-fluid timer-1 mt-5" id="shop-collection">
+        <div class="row timer-2 m-0">
+          <!-- Left Column with Image -->
+          <div class="col-6 timer-3 p-0">
+            <img src="./Images/Timer sec/Image Placeholder.svg"
+              alt="Placeholder Image" class="img-fluid">
+          </div>
+
+          <!-- Right Column with Text -->
+          <div class="col-6 inner-text">
+            <div class="all-text">
+              <strong>Limited addition</strong>
+              <h2>Hurry Up! 30% Off</h2>
+              <p class="offer">Find Clubs that are right for your game</p>
+              <span class="offer">Offer expires in:</span>
+
+              <div class="timer-container mt-3 mb-4">
+                <div class="timer">
+                  <div class="time-box">
+                    <p id="days">00</p>
+                  </div>
+                  <div class="time-box">
+                    <p id="hours">00</p>
+                  </div>
+                  <div class="time-box">
+                    <p id="minutes">00</p>
+                  </div>
+                  <div class="time-box">
+                    <p id="seconds">00</p>
+                  </div>
+                </div>
+              </div>
+              <button>Shop Now</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ///////////////////////////////Shop Collection Section/////////////////////////////////// -->
+
+      <div class="container shop-collection mt-4" id="shopping-section">
+        <h3 class="mb-5 ">Shop Collection</h3>
+        <div class="row">
+          <!-- First Column -->
+          <div class="col-md-6 col-sm-12 mb-4">
+            <div class="shop-img">
+              <img src="./Images/Shop Collection/Paste image (3).svg" alt
+                class="img-fluid">
+              <h5 class="mt-2">Juniors Set</h5>
+              <a href>Collection <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <!-- Second Column -->
+          <div class="col-md-6 col-sm-12">
+            <!-- First Image -->
+            <div class="shop-img-2 mb-4">
+              <img src="./Images/Shop Collection/Paste image (2).svg" alt
+                class="img-fluid">
+              <h5 class="mt-2">Mens Set</h5>
+              <a href>Collection <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <!-- Second Image -->
+            <div class="shop-img-2">
+              <img src="./Images/Shop Collection/Paste image.svg" alt
+                class="img-fluid">
+              <h5 class="mt-2">Women's Set</h5>
+              <a href>Collection <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ///////////////////////////////Latest Articles Section/////////////////////////////////// -->
+      <div id="blur-overlay-5" class="hidden-modal"></div>
+
+      <div id="modal" class="hidden-modal">
+        <div id="modal-content">
+          <p id="modal-text"></p>
+          <button id="close-modal">Close</button>
+        </div>
+      </div>
+
+      <div id="product-section">
+        <h3 class="mb-3 mt-5 container ">Latest Articles</h3>
+      </div>
+      <div class="container latest-article">
+
+        <div class="card card-0a" style="width: 22rem;">
+          <img src="./Images/Latest Articles/img.svg" class="card-img-top"
+            alt="...">
+          <div class="card-body">
+            <p class="card-text">Air Jordan</p>
+            <a href="#">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="card card-0a" style="width: 22rem;">
+          <img src="./Images/Latest Articles/img (1).svg" class="card-img-top"
+            alt="...">
+          <div class="card-body">
+            <p class="card-text">Timeless Green</p>
+            <a href="#">Read More <i class="fas fa-arrow-right"></i></a>
+
+          </div>
+        </div>
+        <div class="card card-0a" style="width: 22rem;">
+          <img src="./Images/Latest Articles/img container.svg"
+            class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">2024 Ryder Cup</p>
+            <a href="#">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ///////////////////////////////NewsLetter Section/////////////////////////////////// -->
+      <div class="newsletter-bg img-fluid mt-4">
+        <img src="./Images/NewsLETTER/Paste image.svg" alt>
+        <h3>Join Our NewsLetter</h3>
+        <p>Sign Up for details, new products and Promotion</p>
+        <a class="email-01"> <i class="fas fa-envelope"
+            style="font-size: 16px; color: #ebe6e6;"></i>
+          Email Address</a>
+        <a class="sign-01">Sign Up</a>
+        <hr>
+
+      </div>
+
+      <div class="newsletter-section">
+        <h2>Join Our Newsletter</h2>
+        <p>Sign up for deals, new products and promotions</p>
+        <div class="newsletter-form">
+          <div class="email-container">
+            <i class="fas fa-envelope email-icon"></i>
+            <span class="email-text">Email address</span>
+          </div>
+          <span class="signup-text">Signup</span>
+        </div>
+        <div class="bottom-line"></div>
+      </div>
+
+      <!-- /* ////////////////////////////////// Instagram feed Section ////////////////////////////////// */ -->
+      <div class="insta-feed mt-3">
+        <h6>NewFeed</h6>
+        <h2>Instagram</h2>
+        <p>Follow us on social media for more discounts</p>
+      </div>
+      <div class="container-fluid">
+        <div class="row ">
+          <div class="col-6 col-md-2 col-sm-2 m-0 p-0">
+            <img src="./Images/Insta Feed/Image.svg" class="img-fluid"
+              alt="Image 1">
+          </div>
+          <div class="col-6 col-md-2 col-sm-2 m-0 p-0">
+            <img src="./Images/Insta Feed/Paste image (2).svg" class="img-fluid"
+              alt="Image 2">
+          </div>
+          <div class="col-6 col-md-2 col-sm-2 m-0 p-0">
+            <img src="./Images/Insta Feed/Paste image (3).svg" class="img-fluid"
+              alt="Image 3">
+          </div>
+          <div class="col-6 col-md-2 col-sm-2 m-0  p-0">
+            <img src="./Images/Insta Feed/Paste image.svg" class="img-fluid"
+              alt="Image 4">
+          </div>
+          <div class="col-6 col-md-2 col-sm-2 m-0  p-0">
+            <img src="./Images/Insta Feed/Paste image (4).svg" class="img-fluid"
+              alt="Image 5">
+          </div>
+          <div class="col-6 col-md-2 col-sm-2 m-0 p-0">
+            <img src="./Images/Insta Feed/Paste image (5).svg" class="img-fluid"
+              alt="Image 6">
+          </div>
+        </div>
+      </div>
+      <!-- /* ////////////////////////////////// Footer ////////////////////////////////// */ -->
+
+      <footer id="contact-section">
+        <div class="container pt-5">
+
+          <div class="row">
+
+            <div class="col-md-6 col-sm-6 section-a">
+              <img class="logo "
+                src="./Images/Favicon/DALL·E-2024-11-27-02.09.ico" alt>
+              <br>
+              <br>
+              <p>More than just a game <br>it's a lifestyle</p>
+              <i class="fab fa-instagram"></i>
+              <i class="fab fa-facebook p-1"></i>
+              <i class="fab fa-youtube p-1"></i>
+              <hr class="hr-1">
+
+            </div>
+
+            <div class="col-md-6 col-sm-6">
+              <div class="row">
+                <div class="col-md-4 col-sm-4 page">
+                  <h5 class="mb-4">Page</h5>
+
+                  <li>Home</li>
+                  <li>Shop</li>
+                  <li>Product</li>
+                  <li>Articles</li>
+                  <li>Contact Us</li>
+                  <hr class="hr-1">
+
+                </div>
+                <div class="col-md-4 col-sm-4 info">
+                  <h5 class="mb-4">Info</h5>
+
+                  <li>Shipping Policy</li>
+                  <li>Return and refund</li>
+                  <li>Support</li>
+                  <li>Faq's</li>
+                  <hr class="hr-1">
+                </div>
+                <div class="col-md-4 col-sm-4 office mb-4">
+
+                  <h5 class="mb-4">Office</h5>
+                  <p>43111 Hi Tau, Street <br>District 1 HCMC <br> ThaiLand</p>
+                  <p>4322-222-689</p>
+                </div>
+
+              </div>
+
+            </div>
+            <hr class="mt-4" style="color: #ebe6e6;">
+
+            <div class="row block">
+              <div class="col-6 col-sm-6 last">Copyright © 2024 AR. All rights
+                reserved | <span>Privacy Policy</span>
+                <span>Terms & Conditions</span>
+              </div>
+
+              <div class="col-6 col-sm-6 mb-5">
+                <div class="row ">
+                  <div class="col-2"><i class="fab fa-cc-visa"
+                      style="font-size: 35px; color: #1a1f71"></i>
+                  </div>
+                  <div class="col-2"><i class="fas fa-credit-card"
+                      style="font-size: 35px;color: #45bce0"></i>
+
+                  </div>
+                  <div class="col-2"><i class="fab fa-cc-mastercard"
+                      style="font-size: 35px; color: #ffffff;"></i>
+                  </div>
+                  <div class="col-2"><i class="fab fa-stripe"
+                      style="font-size: 35px; color: #892edf"></i>
+                  </div>
+                  <div class="col-2"><i class="fab fa-paypal"
+                      style="font-size: 35px;color: #2bf8ff"></i>
+                  </div>
+                  <div class="col-2"><i class="fab fa-apple"
+                      style="font-size: 35px; color: #fdfdfd"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- //////////////////////////////// None display sm screen ///////////////////////////////// -->
+          <div class="container hidden">
+            <div class="row d-flex justify-content-between al-icons">
+              <div class="col-2">
+                <i class="fab fa-cc-visa"
+                  style="font-size: 35px; color: #1a1f71"></i>
+              </div>
+              <div class="col-2">
+                <i class="fas fa-credit-card"
+                  style="font-size: 35px; color: #45bce0"></i>
+              </div>
+              <div class="col-2">
+                <i class="fab fa-cc-mastercard"
+                  style="font-size: 35px; color: #ffffff;"></i>
+              </div>
+              <div class="col-2">
+                <i class="fab fa-stripe"
+                  style="font-size: 35px; color: #892edf"></i>
+              </div>
+              <div class="col-2">
+                <i class="fab fa-paypal"
+                  style="font-size: 35px; color: #2bf8ff"></i>
+              </div>
+              <div class="col-2">
+                <i class="fab fa-apple"
+                  style="font-size: 35px; color: #fdfdfd"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="row container hidden">
+            <div class="col-12 span-001 mt-4"><p>Privacy Police </p> <p>Terms of
+                use </p></div>
+          </div>
+          <div class="row container hidden">
+            <div class="col-12 text-center span-001">
+              <p class="m-0">Copyright © 2024 AR. All rights reserved</p>
+            </div>
+
+          </div>
+
+        </div>
+      </footer>
+
+      <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+      <script src="index.js"></script>
+
+    </body>
+
+  </html>
